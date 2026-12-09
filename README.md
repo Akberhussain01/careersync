@@ -2,6 +2,8 @@
 
 A professional, India-first job-search workspace built with **React 19, TypeScript, Vite, Tailwind CSS v4, Supabase and Recharts**. Track applications on a kanban board, practise with a realistic virtual AI interviewer, visualize momentum with charts, score job descriptions against your profile and build a recruiter-ready resume PDF.
 
+**Live app:** [https://careersync-six.vercel.app](https://careersync-six.vercel.app)
+
 ## Features
 
 - **Public landing page**: explains the product and how it works before sign-in, with a one-click demo
