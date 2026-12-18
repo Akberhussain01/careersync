@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { PublicShell } from '../components/layout/public-shell'
 
 const UPDATED = 'December 19, 2026'
-const CONTACT = 'https://github.com/Akberhussain01/careersync/issues'
+const CONTACT_EMAIL = 'akberhussain040@gmail.com'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -146,11 +146,14 @@ export default function PrivacyPage() {
 
       <Section title="8. Contact">
         <p>
-          Questions about this policy? Open an issue at{' '}
-          <a href={CONTACT} className="font-medium text-indigo-500 hover:underline">
-            github.com/Akberhussain01/careersync/issues
-          </a>{' '}
-          or use the links in the site footer.
+          Questions about this policy? Email us at{' '}
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="font-medium text-indigo-500 hover:underline"
+          >
+            {CONTACT_EMAIL}
+          </a>
+          .
         </p>
       </Section>
 
