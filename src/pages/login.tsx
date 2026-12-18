@@ -308,6 +308,18 @@ export default function LoginPage() {
             </Link>
           </p>
 
+          <p className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] text-muted">
+            <Link to="/guides" className="transition-colors hover:text-ink">
+              Career guides
+            </Link>
+            <Link to="/privacy" className="transition-colors hover:text-ink">
+              Privacy Policy
+            </Link>
+            <Link to="/terms" className="transition-colors hover:text-ink">
+              Terms of Service
+            </Link>
+          </p>
+
           {!configured && (
             <p className="mt-8 text-center text-xs text-muted">
               CareerSync · Free to use · Your data stays on your device

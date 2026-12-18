@@ -298,6 +298,74 @@ export default function LandingPage() {
           </div>
         </section>
 
+        <section id="guides" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-indigo-500">
+                Career guides
+              </p>
+              <h2 className="mt-2 text-3xl font-bold tracking-tight text-ink">
+                Practical advice for your job hunt
+              </h2>
+            </div>
+            <Link
+              to="/guides"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-indigo-500 hover:underline"
+            >
+              Read all guides
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            <Link
+              to="/guides#tailor-resume"
+              className="group rounded-xl border border-line bg-surface p-6 transition-colors hover:border-indigo-500/40"
+            >
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted">Resume</p>
+              <h3 className="mt-2 text-base font-semibold text-ink">
+                How to tailor your resume for Indian tech roles
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Mirror the job description, lead bullets with results and keep the format
+                ATS-friendly.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-indigo-500">
+                Read guide <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+              </span>
+            </Link>
+            <Link
+              to="/guides#virtual-interviews"
+              className="group rounded-xl border border-line bg-surface p-6 transition-colors hover:border-indigo-500/40"
+            >
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted">Interviews</p>
+              <h3 className="mt-2 text-base font-semibold text-ink">
+                Preparing for virtual and AI mock interviews
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Use STAR, quantify impact and turn mock scores into a focused practice plan.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-indigo-500">
+                Read guide <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+              </span>
+            </Link>
+            <Link
+              to="/guides#track-applications"
+              className="group rounded-xl border border-line bg-surface p-6 transition-colors hover:border-indigo-500/40"
+            >
+              <p className="text-xs font-semibold uppercase tracking-wide text-muted">Organisation</p>
+              <h3 className="mt-2 text-base font-semibold text-ink">
+                How to track job applications
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Log every role, set follow-up dates and review your funnel every week.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-indigo-500">
+                Read guide <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+              </span>
+            </Link>
+          </div>
+        </section>
+
         <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
           <div className="relative overflow-hidden rounded-3xl border border-line bg-linear-to-br from-indigo-600 to-violet-600 px-6 py-14 text-center sm:px-12">
             <div className="pointer-events-none absolute -right-20 -top-20 size-64 rounded-full bg-white/10 blur-2xl" />
@@ -336,12 +404,21 @@ export default function LandingPage() {
             <Logo />
             <p className="text-xs text-muted">Built for job seekers across India.</p>
           </div>
-          <nav className="flex items-center gap-5 text-xs text-muted" aria-label="Footer">
+          <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-muted" aria-label="Footer">
             <Link to="/mock-interview" className="transition-colors hover:text-ink">
               Mock interview
             </Link>
             <Link to="/ai-tools" className="transition-colors hover:text-ink">
               AI tools
+            </Link>
+            <Link to="/guides" className="transition-colors hover:text-ink">
+              Guides
+            </Link>
+            <Link to="/privacy" className="transition-colors hover:text-ink">
+              Privacy
+            </Link>
+            <Link to="/terms" className="transition-colors hover:text-ink">
+              Terms
             </Link>
             <Link to="/login" className="transition-colors hover:text-ink">
               Sign in

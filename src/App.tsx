@@ -8,6 +8,9 @@ import MockInterviewPage from './pages/mock-interview'
 import AnalyticsPage from './pages/analytics'
 import SettingsPage from './pages/settings'
 import LandingPage from './pages/landing'
+import GuidesPage from './pages/guides'
+import PrivacyPage from './pages/privacy'
+import TermsPage from './pages/terms'
 import { AppShell } from './components/layout/app-shell'
 import { useAuth } from './providers/auth'
 import { ApplicationDrawerProvider } from './providers/application-drawer'
@@ -51,6 +54,9 @@ export default function App() {
     <Routes>
       <Route path="/login" element={<LoginPage />} />
       <Route path="/" element={<HomeRoute />} />
+      <Route path="/guides" element={<GuidesPage />} />
+      <Route path="/privacy" element={<PrivacyPage />} />
+      <Route path="/terms" element={<TermsPage />} />
       <Route element={<ProtectedShell />}>
         <Route path="/applications" element={<ApplicationsPage />} />
         <Route path="/ai-tools" element={<AIToolsPage />} />
